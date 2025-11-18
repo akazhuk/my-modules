@@ -6,7 +6,7 @@
 
 后端：`php7.4`💻，`Thinkphp 6`🚀，`Event`🔄，`Redis`💾
 
-前端：`vue`🟢⚡，`Element-ui`🎨
+前端：`vue`🟢⚡，`Element-plus`🎨
 
 ---
 
